@@ -25,7 +25,7 @@ export default function About() {
               src="/images/profile/electrical-technician.webp"
               alt="Electrical technician working on a control panel, pictured in ElectroMech's company profile"
               width="800"
-              height="1100"
+              height="300"
               sizes="(max-width: 700px) 100vw, 50vw"
             />
           </div>
