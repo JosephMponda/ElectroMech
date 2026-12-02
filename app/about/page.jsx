@@ -1,6 +1,52 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Credentials } from "@/components/Proof";
+import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
+import { aboutDetails, leadership, siteImages } from "@/lib/site-data";
+
+const icons = {
+  vision: (
+    <>
+      <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z" />
+      <circle cx="12" cy="12" r="3" />
+    </>
+  ),
+  mission: (
+    <>
+      <circle cx="12" cy="12" r="9" />
+      <circle cx="12" cy="12" r="5" />
+      <circle cx="12" cy="12" r="1" />
+    </>
+  ),
+  services: (
+    <>
+      <rect x="3" y="3" width="7" height="7" />
+      <rect x="14" y="3" width="7" height="7" />
+      <rect x="3" y="14" width="7" height="7" />
+      <rect x="14" y="14" width="7" height="7" />
+    </>
+  ),
+};
+
+function ValueIcon({ name }) {
+  return (
+    <svg
+      className="value-icon"
+      viewBox="0 0 24 24"
+      width="28"
+      height="28"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      {icons[name]}
+    </svg>
+  );
+}
 export const metadata = {
   title: "About / Our Team",
   description:
@@ -9,21 +55,17 @@ export const metadata = {
 export default function About() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Engineering with purpose, leading with vision.</h1>
-          <p className="lead">
-            A professional consulting firm providing mechanical and electrical
-            engineering services to industry.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Engineering with purpose, leading with vision."
+        lead="A professional consulting firm providing mechanical and electrical engineering services to industry."
+        image={siteImages.headers.about}
+      />
       <section className="section">
         <div className="container split">
           <div className="image-frame">
             <Image
-              src="/images/profile/electrical-technician.webp"
-              alt="Electrical technician working on a control panel, pictured in ElectroMech's company profile"
+              src={siteImages.about.src}
+              alt={siteImages.about.alt}
               width="800"
               height="300"
               sizes="(max-width: 700px) 100vw, 50vw"
@@ -41,6 +83,15 @@ export default function About() {
           </div>
         </div>
       </section>
+      {(aboutDetails.foundedYear || aboutDetails.story) && (
+        <section className="section section--tint">
+          <div className="container">
+            <SectionHeading title="Our story." />
+            {aboutDetails.foundedYear && <p>Founded in {aboutDetails.foundedYear}.</p>}
+            {aboutDetails.story && <p>{aboutDetails.story}</p>}
+          </div>
+        </section>
+      )}
       <section className="section dark-section">
         <div className="container">
           <SectionHeading
@@ -49,7 +100,7 @@ export default function About() {
           />
           <div className="values">
             <article className="value">
-              
+              <ValueIcon name="vision" />
               <h3>Vision</h3>
               <p>
                 To be the electrical and mechanical consultant of choice in
@@ -57,7 +108,7 @@ export default function About() {
               </p>
             </article>
             <article className="value">
-              
+              <ValueIcon name="mission" />
               <h3>Mission</h3>
               <p>
                 Specifically-designed, practical, innovative, cost-effective
@@ -65,7 +116,7 @@ export default function About() {
               </p>
             </article>
             <article className="value">
-              
+              <ValueIcon name="services" />
               <h3>What we do</h3>
               <p>
                 Design & Development, Project Management, Asset Management and
@@ -86,12 +137,27 @@ export default function About() {
               Speak to the team
             </Link>
           </div>
-          <article className="team-card">
-            <p className="role">Managing Director</p>
-            <h2>Eng. Eugenio Tebulo</h2>
-          </article>
+          <div>
+            {leadership.map((person) => (
+              <article className="team-card" key={person.name}>
+                {person.photo && (
+                  <Image
+                    className="team-photo"
+                    src={person.photo.src}
+                    alt={person.photo.alt}
+                    width={400}
+                    height={500}
+                  />
+                )}
+                <p className="role">{person.role}</p>
+                <h2>{person.name}</h2>
+                {person.bio && <p>{person.bio}</p>}
+              </article>
+            ))}
+          </div>
         </div>
       </section>
+      <Credentials />
     </>
   );
 }
