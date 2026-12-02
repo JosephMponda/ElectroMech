@@ -67,7 +67,7 @@ export default function About() {
               src={siteImages.about.src}
               alt={siteImages.about.alt}
               width="800"
-              height="300"
+              height="560"
               sizes="(max-width: 700px) 100vw, 50vw"
             />
           </div>

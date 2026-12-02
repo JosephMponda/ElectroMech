@@ -6,7 +6,7 @@
 - [ ] **Google Business Profile:** create or claim the listing for the Kawale office (Shop A2, Guoji Shopping Complex, Area 49), verify it, and add the website, phone numbers, hours and real photos.
 - [ ] **Supply verified proof:** years in operation, projects delivered, sectors served (`proofPoints`, `sectors`), and registrations/accreditations (`credentials`) in `lib/site-data.js`, each marked `verified: true` / `confirmed: true`.
 - [ ] **Leadership:** a headshot and short bio for the Managing Director; optional founded year and company story (`leadership`, `aboutDetails`).
-- [ ] **Photos:** take real photos (see the shot list in the review doc). For stock, use only Unsplash photos marked "Download", convert to WebP at the sizes in REVIEW.md, record sources in `public/images/CREDITS.md`, then wire them in `siteImages`. Delete raw originals from `public/images/incoming/` before deploying; that folder is published with the site.
+- [ ] **Photos:** stock photos from the `redesign/polish-and-launch-fixes` branch are in use (`public/images/site/`). Fill in source, photographer and licence for each in `public/images/CREDITS.md` and replace any photo whose licence you cannot confirm. Replace stock with real photos when available. The 78 raw originals stay on that branch; do not copy them into `public/` on main (they would be published with the site).
 - [ ] **Logo:** supply an SVG or transparent PNG as `public/electromech-logo.svg`; the header switches to it automatically.
 - [ ] **Review `/privacy/`** and confirm the form provider named there matches the one chosen.
 - [ ] **Re-test after launch:** mobile, WhatsApp button, quote form, map, PDF link.

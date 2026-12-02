@@ -1,8 +1,21 @@
 # Image credits
 
-Record every photo that is not the company's own. Only use photos whose licence allows commercial use
-(for example Unsplash photos marked "Download", not "For Unsplash+"). Stock photos are for atmosphere only:
-never on project or case-study pages, never labelled as ElectroMech's team or work.
+Stock photos are for atmosphere only: never on project or case-study pages and never labelled as
+ElectroMech's team or work. Only use photos whose licence allows commercial use.
 
-| File | Source URL | Photographer | Licence | Date added |
+The files below were chosen by the site owner from the originals on the branch
+`redesign/polish-and-launch-fixes` (`public/images/incoming/`) and converted to WebP. **The source URL,
+photographer and licence were not recorded with the originals.** Fill in the columns below, and replace any
+photo whose licence you cannot confirm.
+
+| File (public/images/site/) | Original file | Source URL | Photographer | Licence |
 |---|---|---|---|---|
+| hero-pylons-sunset.webp | pylons2.jpg | to be recorded | to be recorded | to be confirmed |
+| service-design-cad.webp | CAD-design.jpg | to be recorded | to be recorded | to be confirmed |
+| service-project-hardhat.webp | hardhat.jpg | to be recorded | to be recorded | to be confirmed |
+| service-asset-substation.webp | substation 2.jpg | to be recorded | to be recorded | to be confirmed |
+| service-advisory-gauges.webp | pressure-gauges.jpg | to be recorded | to be recorded | to be confirmed |
+| about-technician-panel.webp | maintenance 2.jpg | to be recorded | to be recorded | to be confirmed |
+| header-about-pylons.webp | pylons3.jpg | to be recorded | to be recorded | to be confirmed |
+| header-services-gears.webp | gears3.jpg | to be recorded | to be recorded | to be confirmed |
+| header-contact-blueprint.webp | engineering-design3.jpg | to be recorded | to be recorded | to be confirmed |
