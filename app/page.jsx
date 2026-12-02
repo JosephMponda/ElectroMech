@@ -3,6 +3,7 @@ import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { ProofStrip } from "@/components/Proof";
+import { Sectors } from "@/components/Sectors";
 import { faqs, profileUrl, reasons, services, showClientLogos, siteImages } from "@/lib/site-data";
 
 const featuredOrganisations = [
@@ -83,6 +84,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <Sectors />
 
       <section className="section">
         <div className="container">
