@@ -1,6 +1,6 @@
 import { ContactForm } from "@/components/ContactForm";
 import { MapEmbed } from "@/components/MapEmbed";
-import { whatsappLink } from "@/lib/site-data";
+import { company, whatsappLink } from "@/lib/site-data";
 export const metadata = {
   title: "Contact",
   description:
@@ -35,13 +35,12 @@ export default function Contact() {
               </li>
               <li>
                 <strong>Email</strong>
-                <a href="mailto:admin@electromechmw.com">
-                  admin@electromechmw.com
-                </a>
-                <br />
-                <a href="mailto:sales@electromechmw.com">
-                  sales@electromechmw.com
-                </a>
+                {company.emails.map((email, index) => (
+                  <span key={email}>
+                    {index > 0 && <br />}
+                    <a href={"mailto:" + email}>{email}</a>
+                  </span>
+                ))}
               </li>
               <li>
                 <strong>Hours</strong>Mon–Fri, 9:30–16:30
