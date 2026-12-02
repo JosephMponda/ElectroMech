@@ -951,3 +951,45 @@ h2 + .lead {
 .contact-layout {
   align-items: start;
 }
+
+/* Page header banner with navy overlay (image is optional; see PageHero) */
+.page-hero--image {
+  position: relative;
+  overflow: hidden;
+}
+.page-hero-image {
+  object-fit: cover;
+  z-index: 0;
+}
+.page-hero--image::after {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(24, 51, 108, 0.92), rgba(24, 51, 108, 0.7));
+  content: "";
+}
+.page-hero--image .container {
+  position: relative;
+  z-index: 2;
+}
+.credibility-strip strong {
+  color: var(--white);
+}
+.credentials-list {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.value-icon {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: var(--brand-blue);
+}
+.team-photo {
+  width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+  border-radius: 0.7rem;
+}

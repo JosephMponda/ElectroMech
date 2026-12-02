@@ -1,6 +1,7 @@
 import { ContactForm } from "@/components/ContactForm";
 import { MapEmbed } from "@/components/MapEmbed";
-import { company, whatsappLink } from "@/lib/site-data";
+import { PageHero } from "@/components/PageHero";
+import { company, siteImages, whatsappLink } from "@/lib/site-data";
 export const metadata = {
   title: "Contact",
   description:
@@ -9,15 +10,11 @@ export const metadata = {
 export default function Contact() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Bring us the engineering question.</h1>
-          <p className="lead">
-            Tell us what needs to be designed, managed, assessed or clarified.
-            We’ll start with the right scope.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Bring us the engineering question."
+        lead="Tell us what needs to be designed, managed, assessed or clarified. We’ll start with the right scope."
+        image={siteImages.headers.contact}
+      />
       <section className="section">
         <div className="container contact-layout">
           <aside className="contact-panel">

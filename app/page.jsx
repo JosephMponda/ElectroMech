@@ -2,7 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
-import { faqs, profileUrl, reasons, services, showClientLogos } from "@/lib/site-data";
+import { ProofStrip } from "@/components/Proof";
+import { faqs, profileUrl, reasons, services, showClientLogos, siteImages } from "@/lib/site-data";
 
 const featuredOrganisations = [
   { name: "NOCMA", image: "/images/organisations/nocma.webp" },
@@ -25,8 +26,8 @@ export default function Home() {
       <section className="hero on-dark">
         <Image
           className="hero-image"
-          src="/images/profile/power-line-hero.webp"
-          alt="Electricity transmission tower pictured in ElectroMech's company profile"
+          src={siteImages.hero.src}
+          alt={siteImages.hero.alt}
           fill
           priority
           sizes="100vw"
@@ -46,13 +47,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-        <div className="credibility-strip">
-          <div className="container">
-            <div>Mechanical and electrical engineering</div>
-            <div>Practical, project-focused solutions</div>
-            <div>Based in Lilongwe, serving Malawi</div>
-          </div>
-        </div>
+        <ProofStrip />
       </section>
 
       <section className="section">

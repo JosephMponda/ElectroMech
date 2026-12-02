@@ -1,6 +1,7 @@
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
-import { services } from "@/lib/site-data";
+import { PageHero } from "@/components/PageHero";
+import { services, siteImages } from "@/lib/site-data";
 export const metadata = {
   title: "Services",
   description:
@@ -9,15 +10,11 @@ export const metadata = {
 export default function Services() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Engineering excellence through focused, dependable services.</h1>
-          <p className="lead">
-            From planning to delivery, our consultancy services bring together
-            innovation, precision and practical long-term value.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        title="Engineering excellence through focused, dependable services."
+        lead="From planning to delivery, our consultancy services bring together innovation, precision and practical long-term value."
+        image={siteImages.headers.services}
+      />
       <section className="section">
         <div className="container">
           <SectionHeading title="The right level of technical support for the job." />
