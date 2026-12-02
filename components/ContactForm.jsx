@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { sendEnquiry, whatsappText } from "@/lib/enquiry.mjs";
-import { company, salesEmail, services, whatsappLink } from "@/lib/site-data";
+import { company, adminEmail, services, whatsappLink } from "@/lib/site-data";
 
 // Set NEXT_PUBLIC_FORM_ENDPOINT (e.g. a Formspree or Web3Forms URL) at build time to
 // deliver submissions by email. Without it, the form hands the enquiry to WhatsApp.
@@ -110,7 +110,7 @@ export function ContactForm() {
             WhatsApp
           </a>
           , call {company.phones[0].label}, or email{" "}
-          <a href={"mailto:" + salesEmail}>{salesEmail}</a>.
+          <a href={"mailto:" + adminEmail}>{adminEmail}</a>.
         </p>
       )}
     </form>

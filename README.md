@@ -35,11 +35,11 @@ A fast, static-export Next.js website for ElectroMech Solutions Limited. Content
 3. Client-approved project case studies: sector, scope, role, location and outcomes.
 4. Written testimonials and named client-logo permissions, if they are to be used.
 5. Confirmed certifications, registrations and accreditations, if any.
-6. Approved team bios, headshots and the correct public email address. The legacy site conflicts: it shows `admin@electromech.com` while current supplied details use `admin@electromechmw.com`.
+6. Approved team bios, headshots and the correct public email address. Resolved: the owner confirmed `admin@electromech.com` is the live address (set in `lib/site-data.js`).
 7. A form-delivery provider/account and a privacy policy if personal data will be collected.
 
 8. A vector (SVG) or high-resolution transparent logo. The supplied JPG is small; the header uses a white badge to cope.
-9. Confirmation of the public email address (the legacy site showed admin@electromech.com; this build uses admin@electromechmw.com) and a review of `/privacy/`.
+9. A review of `/privacy/`. (Email resolved: `admin@electromech.com`.)
 
 
 ## Logo-permissions checklist

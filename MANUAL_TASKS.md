@@ -1,6 +1,6 @@
 # Manual tasks (not done in code)
 
-- [ ] **Confirm which email addresses are live** (`admin@electromechmw.com`, `sales@electromechmw.com`, legacy `admin@electromech.com`), then edit `adminEmail` / `salesEmail` in `lib/site-data.js` and update the README/AGENTS.md notes.
+- [x] Email resolved: `admin@electromech.com` is live (single constant in `lib/site-data.js`). Optional: confirm whether a separate sales mailbox exists and, if so, add it.
 - [ ] **Create the form endpoint** (Formspree or Web3Forms), set `NEXT_PUBLIC_FORM_ENDPOINT` (and `NEXT_PUBLIC_FORM_ACCESS_KEY` for Web3Forms) in the host's build settings, rebuild, and send a test enquiry.
 - [ ] **Client logos:** get written permission from each organisation, then follow the checklist in README.md before setting `showClientLogos` to `true`.
 - [ ] **Google Business Profile:** create or claim the listing for the Kawale office (Shop A2, Guoji Shopping Complex, Area 49), verify it, and add the website, phone numbers, hours and real photos.

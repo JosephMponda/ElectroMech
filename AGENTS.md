@@ -33,7 +33,7 @@
 
 - Use only verified company facts: services are Design & Development, Project Management, Asset Management, and Advisory.
 - Do not show placeholder text to visitors; hide sections until the company supplies approved content. Never invent clients, project outcomes, certifications, testimonials, awards, or metrics.
-- Public email addresses live only in `adminEmail` and `salesEmail` in `lib/site-data.js`; never hardcode them elsewhere. Keep the email discrepancy visible until resolved: the legacy site shows `admin@electromech.com`; supplied current information uses `admin@electromechmw.com`.
+- The public email address lives only in `adminEmail` in `lib/site-data.js`; never hardcode it elsewhere. The owner confirmed `admin@electromech.com` is the live address (the earlier `admin@electromechmw.com` / `sales@` addresses are not in use). Note the email domain differs from the website domain (`electromechmw.com`); that is intentional.
 - The current stock engineering photography is not an ElectroMech project. Replace it with rights-cleared, compressed project photography and accurate alt text when available.
 
 ## Quality & Deployment
