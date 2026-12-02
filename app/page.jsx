@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
+import { faqSchema } from "@/lib/faq-schema.mjs";
 import { publicFileSize } from "@/lib/file-size.mjs";
 import { ProofStrip } from "@/components/Proof";
 import { Sectors } from "@/components/Sectors";
@@ -26,6 +27,10 @@ export default function Home() {
   const profileSize = publicFileSize(profileUrl);
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema(faqs)) }}
+      />
       <section className="hero on-dark">
         <Image
           className="hero-image"
