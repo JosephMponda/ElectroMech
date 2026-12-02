@@ -8,12 +8,18 @@ const links = [
   ["Contact", "/contact/"],
 ];
 
+const hasSvgLogo = process.env.NEXT_PUBLIC_LOGO_SVG === "1";
+
 export function Brand() {
   return (
-    <Link href="/" className="brand" aria-label="ElectroMech Solutions home">
+    <Link
+      href="/"
+      className={"brand" + (hasSvgLogo ? " brand--clear" : "")}
+      aria-label="ElectroMech Solutions home"
+    >
       <img
         className="brand-logo"
-        src="/electromech-logo.jpg"
+        src={hasSvgLogo ? "/electromech-logo.svg" : "/electromech-logo.jpg"}
         width="249"
         height="169"
         alt="ElectroMech Solutions Limited"

@@ -993,3 +993,9 @@ h2 + .lead {
   margin-bottom: 1rem;
   border-radius: 0.7rem;
 }
+
+/* Transparent/vector logo: no white badge */
+.brand--clear {
+  padding: 0;
+  background: transparent;
+}
