@@ -14,7 +14,11 @@ A fast, static-export Next.js website for ElectroMech Solutions Limited. Content
 - **Static hosting:** upload everything inside `out/` to the web root after `npm run build`.
 - **Netlify / Cloudflare Pages:** set build command to `npm run build`; publish directory is `out`.
 - **Domain:** point `electromechmw.com` to the chosen host, then change the URL in `app/layout.jsx`, `app/sitemap.js` and `public/robots.txt` if the final canonical domain differs.
-- **Form:** set `NEXT_PUBLIC_FORM_ENDPOINT` (see `.env.example`) to a Formspree or Web3Forms endpoint so quote requests arrive by email. If it is not set, the form hands the enquiry to WhatsApp (+265 999 858 218), so no lead is lost.
+- **Form:** set `NEXT_PUBLIC_FORM_ENDPOINT` (see `.env.example`) to a Formspree or Web3Forms endpoint so quote requests arrive by email.
+  1. Create a form at formspree.io (use its `https://formspree.io/f/...` URL) or web3forms.com (endpoint `https://api.web3forms.com/submit`, plus its access key in `NEXT_PUBLIC_FORM_ACCESS_KEY`).
+  2. Set the variable(s) in your host's build settings and rebuild; they are baked in at build time.
+  3. Submit a test enquiry from the live site and confirm it reaches the inbox.
+  If no endpoint is set, the button reads "Continue on WhatsApp" and hands the enquiry to WhatsApp (+265 999 858 218). Run `npm test` to check the form logic.
 
 ## Editorial handover
 

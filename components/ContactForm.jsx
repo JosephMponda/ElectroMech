@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { services, whatsappLink } from "@/lib/site-data";
+import { sendEnquiry, whatsappText } from "@/lib/enquiry.mjs";
+import { company, salesEmail, services, whatsappLink } from "@/lib/site-data";
 
 // Set NEXT_PUBLIC_FORM_ENDPOINT (e.g. a Formspree or Web3Forms URL) at build time to
 // deliver submissions by email. Without it, the form hands the enquiry to WhatsApp.
@@ -19,19 +20,7 @@ export function ContactForm() {
   }, []);
 
   function collect(form) {
-    const data = Object.fromEntries(new FormData(form).entries());
-    return data;
-  }
-
-  function whatsappText(data) {
-    return [
-      "Hello ElectroMech, I would like to request a quote.",
-      `Name: ${data.name || ""}`,
-      `Service: ${data.service || ""}`,
-      `Phone: ${data.phone || ""}`,
-      `Email: ${data.email || ""}`,
-      `Requirement: ${data.message || ""}`,
-    ].join("\n");
+    return Object.fromEntries(new FormData(form).entries());
   }
 
   async function submit(event) {
@@ -46,25 +35,12 @@ export function ContactForm() {
       return;
     }
     setStatus("sending");
-    try {
-      const response = await fetch(endpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          ...(accessKey ? { access_key: accessKey } : {}),
-          subject: `Quote request: ${data.service}`,
-          name: data.name,
-          email: data.email,
-          phone: data.phone,
-          service: data.service,
-          message: data.message,
-        }),
-      });
-      if (!response.ok) throw new Error("Request failed");
+    const result = await sendEnquiry(data, { endpoint, accessKey });
+    if (result.ok) {
       form.reset();
       setService("");
       setStatus("sent");
-    } catch {
+    } else {
       setStatus("error");
     }
   }
@@ -114,7 +90,7 @@ export function ContactForm() {
         </label>
       </div>
       <button className="button" type="submit" disabled={status === "sending"}>
-        {status === "sending" ? "Sending…" : endpoint ? "Send request" : "Send on WhatsApp"}
+        {status === "sending" ? "Sending…" : endpoint ? "Send message" : "Continue on WhatsApp"}
       </button>
       <p className="form-note">
         We use your details only to respond to this enquiry. See our{" "}
@@ -129,8 +105,12 @@ export function ContactForm() {
       )}
       {status === "error" && (
         <p className="form-status form-status--error" role="alert">
-          Your request did not send. Please try again, call +265 999 858 218, or email
-          sales@electromechmw.com.
+          Your request did not send. Please try again, message us on{" "}
+          <a href={whatsappLink()} target="_blank" rel="noreferrer">
+            WhatsApp
+          </a>
+          , call {company.phones[0].label}, or email{" "}
+          <a href={"mailto:" + salesEmail}>{salesEmail}</a>.
         </p>
       )}
     </form>
