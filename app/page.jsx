@@ -126,7 +126,7 @@ export default function Home() {
       {showClientLogos && (
         <section className="section">
           <div className="container">
-            <SectionHeading title="Organisations in our company profile." />
+            <SectionHeading title="Organisations featured in our company profile." />
             <ul className="client-logos">
               {featuredOrganisations.map((organisation) => (
                 <li className="client-logo" key={organisation.name}>
