@@ -36,3 +36,14 @@ A fast, static-export Next.js website for ElectroMech Solutions Limited. Content
 
 8. A vector (SVG) or high-resolution transparent logo. The supplied JPG is small; the header uses a white badge to cope.
 9. Confirmation of the public email address (the legacy site showed admin@electromech.com; this build uses admin@electromechmw.com) and a review of `/privacy/`.
+
+
+## Logo-permissions checklist
+
+Before setting `showClientLogos` to `true` in `lib/site-data.js`:
+
+- [ ] Written permission (email is fine) from each organisation whose logo appears.
+- [ ] The permission says how the logo may be described (for example "clients" versus "organisations we have worked with"). Retitle the section in `app/page.jsx` to match exactly.
+- [ ] Logo files supplied by the organisation, or confirmed as acceptable to use.
+- [ ] A copy of each permission saved by the company, and the date noted here.
+- [ ] Remove any logo that has not been approved from `featuredOrganisations` in `app/page.jsx`.
