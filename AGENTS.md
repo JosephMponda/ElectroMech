@@ -9,7 +9,7 @@
 ## Architecture
 
 - App Router pages are in `app/`; shared presentation components are in `components/`.
-- `lib/site-data.js` is the single source for services, generated service-page content, company-profile URL, and starter insight cards. Edit it before duplicating service copy across pages.
+- `lib/site-data.js` is the single source for services, generated service-page content, company-profile URL, proof/credential/sector/leadership data and image slots. Edit it before duplicating service copy across pages.
 - `app/services/[slug]/page.jsx` statically generates every service route from that data.
 - `next.config.mjs` uses `output: 'export'`; do not introduce server-only features, image optimisation, API routes, or middleware without changing the deployment model.
 - The contact form posts to `NEXT_PUBLIC_FORM_ENDPOINT` when set, otherwise opens WhatsApp with the enquiry prefilled.

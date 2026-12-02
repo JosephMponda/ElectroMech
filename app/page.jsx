@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
+import { publicFileSize } from "@/lib/file-size.mjs";
 import { ProofStrip } from "@/components/Proof";
 import { Sectors } from "@/components/Sectors";
 import { faqs, profileUrl, reasons, services, showClientLogos, siteImages } from "@/lib/site-data";
@@ -22,6 +23,7 @@ const steps = [
 ];
 
 export default function Home() {
+  const profileSize = publicFileSize(profileUrl);
   return (
     <>
       <section className="hero on-dark">
@@ -64,7 +66,7 @@ export default function Home() {
               with unmatched customer service.
             </p>
             <a className="button" href={profileUrl} target="_blank" rel="noreferrer">
-              Download company profile
+              Download company profile{profileSize ? ` (PDF, ${profileSize})` : ""}
             </a>
           </div>
         </div>

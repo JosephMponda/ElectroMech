@@ -22,7 +22,7 @@ A fast, static-export Next.js website for ElectroMech Solutions Limited. Content
 
 ## Editorial handover
 
-- Edit services and the three initial insight summaries in `lib/site-data.js`.
+- Edit services, proof points, credentials, sectors, leadership and image slots in `lib/site-data.js`. Proof points, credentials and sectors render only when an entry is marked `verified: true` / `confirmed: true`; supply only facts the company has confirmed.
 - The service detail pages are generated automatically from those records.
 - Replace the company-profile images with rights-cleared project photography when available. `showClientLogos` in `lib/site-data.js` hides the client-logo strip until each organisation approves it.
 - Projects and Insights pages are hidden from navigation, the sitemap and search (noindex) until real case studies and articles exist.
