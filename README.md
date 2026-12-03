@@ -51,3 +51,7 @@ Before setting `showClientLogos` to `true` in `lib/site-data.js`:
 - [ ] Logo files supplied by the organisation, or confirmed as acceptable to use.
 - [ ] A copy of each permission saved by the company, and the date noted here.
 - [ ] Remove any logo that has not been approved from `featuredOrganisations` in `app/page.jsx`.
+
+## Homepage carousel
+
+`components/Carousel.jsx` is a manual, swipeable carousel (CSS scroll-snap, no autoplay, no library). Edit `carouselSlides` in `lib/site-data.js` (image, alt text, title, caption) or set `showCarousel` to `false` to hide it. Slide images are 800x560 WebP under 100 KB in `public/images/site/`. They are stock photos: captions must name engineering topics only, never specific projects, clients or capabilities beyond the stated services.

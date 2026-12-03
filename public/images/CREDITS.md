@@ -27,3 +27,8 @@ photo whose licence you cannot confirm.
 | header-service-project.webp | crane.jpg | to be recorded | to be recorded | to be confirmed |
 | header-service-asset.webp | substation.jpg | to be recorded | to be recorded | to be confirmed |
 | header-service-advisory.webp | control room.jpg | to be recorded | to be recorded | to be confirmed |
+| carousel-mechanical-lathe.webp | lathe3.jpg | to be recorded | to be recorded | to be confirmed |
+| carousel-electrical-cabinet.webp | circuit-breaker3.jpg | to be recorded | to be recorded | to be confirmed |
+| carousel-piping-pumps.webp | pipe-valve4.jpg | to be recorded | to be recorded | to be confirmed |
+| carousel-measurement-calipers.webp | venier.jpg | to be recorded | to be recorded | to be confirmed |
+| carousel-electrical-windings.webp | windings.jpg | to be recorded | to be recorded | to be confirmed |

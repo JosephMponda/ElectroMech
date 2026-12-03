@@ -4,9 +4,19 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { faqSchema } from "@/lib/faq-schema.mjs";
 import { publicFileSize } from "@/lib/file-size.mjs";
+import { Carousel } from "@/components/Carousel";
 import { ProofStrip } from "@/components/Proof";
 import { Sectors } from "@/components/Sectors";
-import { faqs, profileUrl, reasons, services, showClientLogos, siteImages } from "@/lib/site-data";
+import {
+  carouselSlides,
+  faqs,
+  profileUrl,
+  reasons,
+  services,
+  showCarousel,
+  showClientLogos,
+  siteImages,
+} from "@/lib/site-data";
 
 const featuredOrganisations = [
   { name: "NOCMA", image: "/images/organisations/nocma.webp" },
@@ -91,6 +101,17 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {showCarousel && (
+        <section className="section section--tint">
+          <div className="container">
+            <Carousel slides={carouselSlides} label="Engineering disciplines">
+              <SectionHeading title="Disciplines we cover." />
+            </Carousel>
+            <p className="carousel-note">Illustrative stock photography.</p>
+          </div>
+        </section>
+      )}
 
       <Sectors />
 

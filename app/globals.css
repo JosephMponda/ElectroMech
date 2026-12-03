@@ -999,3 +999,94 @@ h2 + .lead {
   padding: 0;
   background: transparent;
 }
+
+/* Homepage carousel (manual, scroll-snap, no autoplay) */
+.carousel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.carousel-status {
+  margin: 0 0.4rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.carousel-button {
+  display: grid;
+  width: 2.8rem;
+  height: 2.8rem;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+.carousel-button:disabled {
+  cursor: default;
+  opacity: 0.4;
+}
+.carousel-button:not(:disabled):hover {
+  border-color: var(--brand-blue);
+  color: var(--brand-blue);
+}
+.carousel-button:focus-visible,
+.carousel-track:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.carousel-track {
+  display: flex;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding: 0 0 0.6rem;
+  overflow-x: auto;
+  list-style: none;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+.carousel-slide {
+  flex: 0 0 85%;
+  scroll-snap-align: start;
+}
+@media (min-width: 48rem) {
+  .carousel-slide {
+    flex-basis: calc(50% - 0.5rem);
+  }
+}
+@media (min-width: 70rem) {
+  .carousel-slide {
+    flex-basis: calc(33.333% - 0.67rem);
+  }
+}
+.carousel-slide figure {
+  margin: 0;
+}
+.carousel-slide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.7rem;
+}
+.carousel-slide figcaption {
+  display: grid;
+  gap: 0.2rem;
+  margin-top: 0.8rem;
+  color: var(--muted);
+}
+.carousel-slide figcaption strong {
+  color: var(--ink);
+}
+.carousel-note {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
