@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { PageHero } from "@/components/PageHero";
+import { siteImages } from "@/lib/site-data";
 
 export const metadata = {
   title: "Insights",
@@ -9,20 +11,17 @@ export const metadata = {
 export default function Insights() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Insights are on the way.</h1>
-          <p className="lead">
-            We are preparing practical articles on electrical and mechanical engineering. In the
-            meantime, our team is happy to answer your questions directly.
-          </p>
-          <div className="hero-actions">
+      <PageHero
+        title="Insights are on the way."
+        lead="We are preparing practical articles on electrical and mechanical engineering. In the meantime, our team is happy to answer your questions directly."
+        image={siteImages.headers.insights}
+      >
+        <div className="hero-actions">
             <Link className="button" href="/contact/">
               Ask the team
             </Link>
           </div>
-        </div>
-      </section>
+      </PageHero>
     </>
   );
 }

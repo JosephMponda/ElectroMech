@@ -1,7 +1,8 @@
 import Image from "next/image";
 
 // Page header. With an image ({ src }) it becomes a decorative banner under a navy overlay.
-export function PageHero({ title, lead, image }) {
+// Children (for example buttons) render below the lead text.
+export function PageHero({ title, lead, image, children }) {
   return (
     <section className={"page-hero" + (image ? " page-hero--image" : "")}>
       {image && (
@@ -10,6 +11,7 @@ export function PageHero({ title, lead, image }) {
       <div className="container">
         <h1>{title}</h1>
         {lead && <p className="lead">{lead}</p>}
+        {children}
       </div>
     </section>
   );

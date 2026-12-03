@@ -19,3 +19,11 @@ photo whose licence you cannot confirm.
 | header-about-pylons.webp | pylons3.jpg | to be recorded | to be recorded | to be confirmed |
 | header-services-gears.webp | gears3.jpg | to be recorded | to be recorded | to be confirmed |
 | header-contact-blueprint.webp | engineering-design3.jpg | to be recorded | to be recorded | to be confirmed |
+| header-privacy-circuit.webp | pcb3.jpg | to be recorded | to be recorded | to be confirmed |
+| header-projects-silhouette.webp | silhouette.jpg | to be recorded | to be recorded | to be confirmed |
+| header-insights-drawing.webp | engineering-drawing.jpg | to be recorded | to be recorded | to be confirmed |
+| header-notfound-voltage.webp | high-voltage-symbol.jpg | to be recorded | to be recorded | to be confirmed |
+| header-service-design.webp | engineering-design2.jpg | to be recorded | to be recorded | to be confirmed |
+| header-service-project.webp | crane.jpg | to be recorded | to be recorded | to be confirmed |
+| header-service-asset.webp | substation.jpg | to be recorded | to be recorded | to be confirmed |
+| header-service-advisory.webp | control room.jpg | to be recorded | to be recorded | to be confirmed |

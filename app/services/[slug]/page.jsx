@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { services, serviceBySlug } from "@/lib/site-data";
+import { PageHero } from "@/components/PageHero";
+import { services, serviceBySlug, siteImages } from "@/lib/site-data";
 export function generateStaticParams() {
   return services.map(({ slug }) => ({ slug }));
 }
@@ -19,12 +20,11 @@ export default async function ServicePage({ params }) {
   if (!service) notFound();
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>{service.title}</h1>
-          <p className="lead">{service.summary}</p>
-        </div>
-      </section>
+      <PageHero
+        title={service.title}
+        lead={service.summary}
+        image={siteImages.serviceHeaders[service.slug]}
+      />
       <section className="section">
         <div className="container service-intro">
           <div className="service-image-frame">

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { profileUrl } from "@/lib/site-data";
+import { PageHero } from "@/components/PageHero";
+import { profileUrl, siteImages } from "@/lib/site-data";
 
 export const metadata = {
   title: "Projects",
@@ -10,14 +11,12 @@ export const metadata = {
 export default function Projects() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Project work, shared on request.</h1>
-          <p className="lead">
-            Our company profile describes our services and the organisations we work with. To
-            discuss relevant experience for your project, get in touch.
-          </p>
-          <div className="hero-actions">
+      <PageHero
+        title="Project work, shared on request."
+        lead="Our company profile describes our services and the organisations we work with. To discuss relevant experience for your project, get in touch."
+        image={siteImages.headers.projects}
+      >
+        <div className="hero-actions">
             <a className="button" href={profileUrl} target="_blank" rel="noreferrer">
               Download company profile
             </a>
@@ -25,8 +24,7 @@ export default function Projects() {
               Contact us
             </Link>
           </div>
-        </div>
-      </section>
+      </PageHero>
     </>
   );
 }

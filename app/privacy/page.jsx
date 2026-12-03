@@ -1,4 +1,5 @@
-import { company } from "@/lib/site-data";
+import { PageHero } from "@/components/PageHero";
+import { company, siteImages } from "@/lib/site-data";
 
 export const metadata = {
   title: "Privacy notice",
@@ -8,12 +9,11 @@ export const metadata = {
 export default function Privacy() {
   return (
     <>
-      <section className="page-hero">
-        <div className="container">
-          <h1>Privacy notice</h1>
-          <p className="lead">How we handle information you send us through this website.</p>
-        </div>
-      </section>
+      <PageHero
+        title="Privacy notice"
+        lead="How we handle information you send us through this website."
+        image={siteImages.headers.privacy}
+      />
       <section className="section">
         <div className="container prose">
           <h2>What we collect</h2>
