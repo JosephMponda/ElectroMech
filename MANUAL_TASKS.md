@@ -10,3 +10,4 @@
 - [ ] **Logo:** supply an SVG or transparent PNG as `public/electromech-logo.svg`; the header switches to it automatically.
 - [ ] **Review `/privacy/`** and confirm the form provider named there matches the one chosen.
 - [ ] **Re-test after launch:** mobile, WhatsApp button, quote form, map, PDF link.
+- [ ] **Public sector page (branch `public-sector-page`, off until confirmed):** ask the directors whether ElectroMech bids for government or parastatal work and holds an active MANEPS vendor registration. If so, fill in `publicSector` in `lib/site-data.js` (intro, `maneps.registered/vendorName/status` exactly as shown on MANEPS, categories, documents available on request) and set `show: true`. Do not claim registration or documents that are not confirmed.

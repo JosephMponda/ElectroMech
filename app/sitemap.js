@@ -1,3 +1,5 @@
+import { publicSector } from "@/lib/site-data";
+
 export const dynamic = "force-static";
 
 export default function sitemap() {
@@ -10,6 +12,7 @@ export default function sitemap() {
     "/services/asset-management/",
     "/services/advisory/",
     "/contact/",
+    ...(publicSector.show ? ["/public-sector/"] : []),
     "/privacy/",
   ];
   return routes.map((route) => ({

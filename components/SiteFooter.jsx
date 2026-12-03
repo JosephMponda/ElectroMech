@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Brand } from "./SiteHeader";
-import { company, profileUrl, services } from "@/lib/site-data";
+import { company, profileUrl, publicSector, services } from "@/lib/site-data";
 
 export function SiteFooter() {
   return (
@@ -32,6 +32,11 @@ export function SiteFooter() {
             <li>
               <Link href="/contact/">Contact</Link>
             </li>
+            {publicSector.show && (
+              <li>
+                <Link href="/public-sector/">Public sector</Link>
+              </li>
+            )}
             <li>
               <a href={profileUrl} target="_blank" rel="noreferrer">
                 Company profile (PDF)
